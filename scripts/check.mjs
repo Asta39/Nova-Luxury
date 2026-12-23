@@ -23,6 +23,6 @@ for (const f of files) {
   if (/undefined|\[object/.test(h.replace(/<script[\s\S]*?<\/script>/g, ''))) say('leaked undefined');
 }
 for (const f of await readdir('dist/assets')) if (f.endsWith('.js') && !f.includes('.map')) for (const [, v] of (await readFile(`dist/assets/${f}`, 'utf8')).matchAll(/"(\/video\/[^"`$]+)"/g)) if (!ok(v)) bad.push(`missing ${v}`);
-for (const v of ['field', 'field-tall', 'clearing', 'conservation', 'garden', 'render']) if (!existsSync(`dist/video/${v}.mp4`)) bad.push(`missing video ${v}`);
+for (const v of ['field', 'field-tall', 'clearing', 'conservation', 'garden', 'render', 'render-small']) if (!existsSync(`dist/video/${v}.mp4`)) bad.push(`missing video ${v}`);
 console.log(bad.length ? bad.join('\n') : `${files.length} pages checked, no problems`);
 process.exit(bad.length ? 1 : 0);

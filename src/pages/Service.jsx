@@ -1,5 +1,5 @@
 import Icon from '../components/Icon';
-import { Cta, Faqs, Img, Loop } from '../components/ui';
+import { Cta, Faqs, Img, Loop, fill } from '../components/ui';
 import { Guide, When } from '../components/Guide';
 import TentSize from '../components/TentSize';
 import { guides } from '../content/guides';
@@ -24,7 +24,7 @@ export default function Service({ s }) {
       </section>
       <div className="wrap"><div className="media">{s.video ? <Loop name={s.video} poster={s.hero} eager /> : <Img name={s.hero} eager />}</div></div>
       <section className="parts wrap">
-        {s.parts.map(([t, d, img]) => <article key={t} data-rise><Img name={img} sizes="(max-width: 800px) 100vw, 31vw" /><h2>{t}</h2><p>{d}</p></article>)}
+        {s.parts.map(([t, d, img]) => <article key={t} data-rise><Img name={img} sizes={`(max-width: 800px) ${fill(img, 100, 4 / 3)}, ${fill(img, 31, 4 / 5)}`} /><h2>{t}</h2><p>{d}</p></article>)}
       </section>
       <Guide {...g} />
       {s.event === 'tents' && <TentSize />}

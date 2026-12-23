@@ -8,6 +8,8 @@ import { alts } from '../content/alts';
 export const reduced = () => typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 export const wa = (text) => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`;
 export const ratio = (n) => images[n].w / images[n].h;
+// Width a photo is really drawn at, in vw, when it is cropped to fill a box `vw` wide with the given shape.
+export const fill = (n, vw, box) => `${Math.ceil(vw * Math.max(1, ratio(n) / box))}vw`;
 
 const set = (n, ext) => images[n].widths.map((w) => `${base}/img/${n}-${w}.${ext} ${w}w`).join(', ');
 // tall: phones and tablets held upright get a crop of the middle, so a full-height photo stays sharp.
@@ -27,14 +29,15 @@ export function Img({ name, alt = alts[name], sizes = '100vw', eager, later, tal
 }
 
 // Silent background loop. Loads only near the viewport, stops off-screen, and can be paused.
-export function Loop({ name, tall, poster, alt, sizes = '100vw', eager, button = true }) {
+// small: a lighter file for phone-width screens.
+export function Loop({ name, tall, small, poster, alt, sizes = '100vw', eager, button = true }) {
   const box = useRef(null); const vid = useRef(null);
   const [src, setSrc] = useState(null);
   const [paused, setPaused] = useState(false);
   const [on, setOn] = useState(false);
   useEffect(() => {
     if (reduced() || navigator.connection?.saveData) { setPaused(true); }
-    const file = tall && window.matchMedia(upright).matches ? tall : name;
+    const file = tall && window.matchMedia(upright).matches ? tall : small && window.matchMedia('(max-width: 700px)').matches ? small : name;
     let seen = false;
     // The page and its photos come first; the video starts downloading after them.
     const start = () => setSrc(`${base}/video/${file}.mp4`);
@@ -44,7 +47,7 @@ export function Loop({ name, tall, poster, alt, sizes = '100vw', eager, button =
     }, { rootMargin: '120px' });
     io.observe(box.current);
     return () => { io.disconnect(); window.removeEventListener('load', start); };
-  }, [name, tall, eager]);
+  }, [name, tall, small, eager]);
   useEffect(() => {
     const v = vid.current; if (!v || !src) return;
     if (on && !paused) v.play().catch(() => {}); else v.pause();

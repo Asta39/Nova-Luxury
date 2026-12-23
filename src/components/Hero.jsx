@@ -63,7 +63,7 @@ export default function Hero() {
         <div className="frame">
           {scenes.map(([img, line, alt]) => (
             <figure className="shot" key={line}>
-              {img ? rest && <Img later name={img} alt={alt} sizes={cover} tall={img !== 'tent1'} /> : <Loop name="field" tall="field-tall" poster="field-aerial" sizes={cover} eager alt="Aerial view of a green clearing with rows of white chairs set for a ceremony" />}
+              {img ? rest && <Img later name={img} alt={alt} sizes={cover} tall /> : <Loop name="field" tall="field-tall" poster="field-aerial" sizes={cover} eager alt="Aerial view of a green clearing with rows of white chairs set for a ceremony" />}
               <figcaption className="cap-still">{line}</figcaption>
             </figure>
           ))}

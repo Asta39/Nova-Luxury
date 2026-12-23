@@ -118,7 +118,7 @@ export default function Home() {
       <section className="render" data-dark><div className="wrap">
         <div className="render-text"><h2>See the room before it exists.</h2>
           <p>For larger events we can model the space in 3D, so you can check the stage, the tables and the sightlines before anything is built.</p></div>
-        <div className="render-video"><Loop name="render" poster="render-still" alt="3D render of a ballroom with a lit stage, screens and black-draped tables" sizes="94vw" /></div>
+        <div className="render-video"><Loop name="render" small="render-small" poster="render-still" alt="3D render of a ballroom with a lit stage, screens and black-draped tables" sizes="94vw" /></div>
       </div></section>
       <Trip />
       <Quotes />

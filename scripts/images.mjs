@@ -18,7 +18,7 @@ const R = {
   seats9: { sat: 0.92, crop: [0, 0, 1, 0.81] }, seats10: { crop: [0.16, 0, 1, 1] }, seats11: { crop: [0, 0, 1, 0.88] },
   stage2: { crop: [0.15, 0.1, 1, 0.8] }, stage4: { crop: [0, 0, 1, 0.8] }, stage6: {}, stage8: {}, stage9: { sat: 0.88 }, stage10: {}, stage11: {}, stage12: {},
   'render-still': {},
-  tent1: { crop: [0.05, 0.15, 0.95, 0.95] }, tent3: { sat: 0.9, crop: [0, 0, 1, 0.8] }, tent7: { crop: [0, 0, 1, 0.86] }, tent8: { sat: 0.72 },
+  tent1: { crop: [0.05, 0.15, 0.95, 0.95], tall: true }, tent3: { sat: 0.9, crop: [0, 0, 1, 0.8] }, tent7: { crop: [0, 0, 1, 0.86] }, tent8: { sat: 0.72 },
   tent9: { sat: 0.9, crop: [0, 0, 1, 0.82] }, tent11: {}, tent12: { crop: [0, 0, 0.86, 1] },
   IUCN2: { sat: 0.88, crop: [0, 0, 1, 0.88] }, IUCN3: { sat: 0.8, crop: [0, 0, 1, 0.8] }, IUCN4: { sat: 0.82, crop: [0, 0, 1, 0.86] }, IUCN5: { crop: [0, 0, 1, 0.78] },
 };
@@ -52,7 +52,7 @@ async function one(name) {
     await r.clone().webp({ quality: 74 }).toFile(`public/img/${name}-${x}.webp`);
   }
   if (tall) {
-    const r = sharp(buf).resize(Math.round((h * 2) / 3), h, { fit: 'cover' });
+    const r = sharp(buf).resize(Math.round((Math.min(h, 1400) * 2) / 3), Math.min(h, 1400), { fit: 'cover' });
     await r.clone().avif({ quality: 42, effort: 6 }).toFile(`public/img/${name}-tall.avif`);
     await r.clone().webp({ quality: 72 }).toFile(`public/img/${name}-tall.webp`);
   }
