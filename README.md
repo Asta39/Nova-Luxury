@@ -1,107 +1,35 @@
-# React
+# Nova Luxury Events
 
-A modern React-based project utilizing the latest frontend technologies and tools for building responsive web applications.
+The website for Nova Luxury Events, Nairobi. React and Vite, built to plain HTML files that any Apache host can serve.
 
-## 🚀 Features
-
-- **React 18** - React version with improved rendering and concurrent features
-- **Vite** - Lightning-fast build tool and development server
-- **Redux Toolkit** - State management with simplified Redux setup
-- **TailwindCSS** - Utility-first CSS framework with extensive customization
-- **React Router v6** - Declarative routing for React applications
-- **Data Visualization** - Integrated D3.js and Recharts for powerful data visualization
-- **Form Management** - React Hook Form for efficient form handling
-- **Animation** - Framer Motion for smooth UI animations
-- **Testing** - Jest and React Testing Library setup
-
-## 📋 Prerequisites
-
-- Node.js (v14.x or higher)
-- npm or yarn
-
-## 🛠️ Installation
-
-1. Install dependencies:
-   ```bash
-   npm install
-   # or
-   yarn install
-   ```
-   
-2. Start the development server:
-   ```bash
-   npm start
-   # or
-   yarn start
-   ```
-
-## 📁 Project Structure
-
-```
-react_app/
-├── public/             # Static assets
-├── src/
-│   ├── components/     # Reusable UI components
-│   ├── pages/          # Page components
-│   ├── styles/         # Global styles and Tailwind configuration
-│   ├── App.jsx         # Main application component
-│   ├── Routes.jsx      # Application routes
-│   └── index.jsx       # Application entry point
-├── .env                # Environment variables
-├── index.html          # HTML template
-├── package.json        # Project dependencies and scripts
-├── tailwind.config.js  # Tailwind CSS configuration
-└── vite.config.js      # Vite configuration
-```
-
-## 🧩 Adding Routes
-
-To add new routes to the application, update the `Routes.jsx` file:
-
-```jsx
-import { useRoutes } from "react-router-dom";
-import HomePage from "pages/HomePage";
-import AboutPage from "pages/AboutPage";
-
-const ProjectRoutes = () => {
-  let element = useRoutes([
-    { path: "/", element: <HomePage /> },
-    { path: "/about", element: <AboutPage /> },
-    // Add more routes as needed
-  ]);
-
-  return element;
-};
-```
-
-## 🎨 Styling
-
-This project uses Tailwind CSS for styling. The configuration includes:
-
-- Forms plugin for form styling
-- Typography plugin for text styling
-- Aspect ratio plugin for responsive elements
-- Container queries for component-specific responsive design
-- Fluid typography for responsive text
-- Animation utilities
-
-## 📱 Responsive Design
-
-The app is built with responsive design using Tailwind CSS breakpoints.
-
-
-## 📦 Deployment
-
-Build the application for production:
+## Commands
 
 ```bash
-npm run build
+npm install
+npm run dev      # local site with live reload
+npm run build    # photos, bundle and finished pages into dist/
+npm run check    # links, images, titles and headings in dist/
+npm run preview  # serves dist/ at http://localhost:4600
 ```
 
-## 🙏 Acknowledgments
+## Changing things
 
-- Built with [Rocket.new](https://rocket.new)
-- Powered by React and Vite
-- Styled with Tailwind CSS
+| To change | Edit |
+| --- | --- |
+| Phone, email, hours, social links, client names, quotes, steps | `src/content/site.js` |
+| Projects on the work page | `src/content/work.js` |
+| Service pages and their questions | `src/content/services.js` |
+| Enquiry options (events, guests, budgets) | `src/content/brief.js` |
+| Terms and privacy | `src/content/legal.js` |
+| Page titles and search descriptions | `src/head.js` and `src/content/services.js` |
+| Redirects from the old site | `src/redirects.js` |
 
-Built with ❤️ on Rocket.new
+### Adding a photo
+
+Put the original in `photos/`, add its name to `scripts/images.mjs`, and use that name in the content files. The build makes every size in AVIF and WebP. Use only photos of events Nova set up.
+
+## Putting it live
+
+1. Run `npm run build` and `npm run check`.
+2. In cPanel, download a copy of the current `public_html`.
+3. Replace the old site's files with everything inside `dist/`, including the hidden `.htaccess`. Leave folders that aren't part of the site, such as `.well-known`.

@@ -1,0 +1,13 @@
+[
+  {"id":"iucn","name":"IUCN","w":91,"h":87},
+  {"id":"kws","name":"Kenya Wildlife Service","w":140,"h":60},
+  {"id":"tourism","name":"Ministry of Tourism & Wildlife","w":82,"h":92},
+  {"id":"wrti","name":"Wildlife Research & Training Institute","w":132,"h":69},
+  {"id":"wildlifedirect","name":"WildlifeDirect","w":113,"h":74},
+  {"id":"adede","name":"Adede & Co. Advocates","w":93,"h":81},
+  {"id":"nordel","name":"Nordel Logistics","w":115,"h":70},
+  {"id":"harmani","name":"Harmani Technology","w":69,"h":92},
+  {"id":"appex","name":"Appex ICT Solutions","w":88,"h":82},
+  {"id":"sleepypanda","name":"Sleepy Panda Enterprise","w":88,"h":91},
+  {"id":"luna","name":"Luna Graphics","w":127,"h":57}
+]

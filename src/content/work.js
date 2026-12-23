@@ -1,0 +1,70 @@
+// Every photo here is from an event Nova set up. `rows` are photo rows on the project page.
+export const work = [
+  {
+    slug: 'a-clearing-in-the-trees',
+    seo: ["Garden wedding in a forest clearing, Kenya", "A garden wedding in a clearing: white chairs, a petal aisle and a rose arbour, then dinner under a single white marquee. Planned and built by Nova."], kind: 'Weddings', title: 'A clearing in the trees', meta: 'J & M, January 2025',
+    cover: 'ceremony-aisle', video: 'clearing', poster: 'tent-aerial',
+    intro: 'The ceremony took one end of the clearing: white chairs, a line of petals and an arbour of roses against the hedge. The reception took the other, under a single white marquee you could only really see from the air.',
+    details: ['Outdoor ceremony with a rose arbour', 'Lined marquee with fairy lights', 'Monogrammed dance floor', 'Forest green napkins on woven mats', 'Cake table built from pallets'],
+    rows: [['field-aerial'], ['ceremony-hedge', 'arbour-roses'], ['reception-wide'], ['green-napkins', 'top-table'], ['tent-aerial-close', 'cake']],
+    credit: 'Film and stills: RL Wedding Films',
+  },
+  {
+    slug: 'africa-conservation-forum-2024',
+    seo: ["Africa Conservation Forum 2024: stage and set", "How Nova set up the Africa Conservation Forum 2024 for IUCN: a plenary stage with two screens, working rooms and one patterned set throughout."], kind: 'Corporate', title: 'Africa Conservation Forum 2024', meta: 'IUCN, with the Ministry of Tourism & Wildlife',
+    cover: 'stage4',
+    intro: 'One forum, several rooms. A plenary hall with a full stage and two screens, and a glass-walled room for working sessions, tied together by one patterned stage set that delegates saw wherever they sat.',
+    details: ['Branded stage sets in matching pattern', 'Panel seating and plenary layout', 'Screens and stage lighting', 'Round-table breakout room'],
+    rows: [['IUCN2'], ['IUCN5', 'stage2'], ['IUCN3', 'IUCN4']],
+  },
+  {
+    slug: 'the-stone-wall-garden',
+    seo: ["Orange garden wedding under a canopy, Kenya", "A walled garden wedding under a timber canopy, with orange flowers, gold chairs and basket lights. See the decor by day and by fairy light."], kind: 'Weddings', title: 'The stone wall garden', meta: 'M & E',
+    cover: 'seats4', video: 'garden', poster: 'garden-under-canopy',
+    intro: 'A walled garden, a timber canopy and one colour carried all the way through. Orange in the flowers, on the plates and hanging from the baskets overhead. When it got dark, the fairy lights took over.',
+    details: ['Timber canopy with draped cloth roof', 'Basket pendants with hanging flowers', 'Gold chiavari chairs', 'Backdrop with monogram and pampas', 'Fairy lights for the evening'],
+    rows: [['tent4'], ['seats3', 'seats4'], ['tent6']],
+  },
+  {
+    slug: 'down-by-the-lake',
+    seo: ["Lakeside wedding with a clear-roof marquee", "A lakeside wedding in Kenya: vows under the acacias, then dinner in a clear-roof marquee with blue and orange tables and a printed dance floor."], kind: 'Weddings', title: 'Down by the lake', meta: 'S & E, December 2024',
+    cover: 'seats10',
+    intro: 'Vows under the acacias with the lake behind, then dinner in a clear-roofed marquee so nobody had to give up the view. Blue and orange ran from the aisle to the tables.',
+    details: ['Draped canopies on both sides of the aisle', 'Clear-roof marquee', 'Suspended flower installation', 'Printed dance floor', 'Blue linen with orange flowers'],
+    rows: [['tent12'], ['stage10', 'seats11']],
+  },
+  {
+    slug: 'the-savannah-tent',
+    seo: ["Conservation gala dinner in a marquee, Kenya", "A formal conservation dinner in a white marquee, with life-size elephants, a giraffe at the door and coloured drapes along the whole roof."], kind: 'Corporate', title: 'The savannah tent', meta: 'Conservation dinner',
+    cover: 'savannah-interior', video: 'conservation', poster: 'savannah-interior',
+    intro: 'Life-size elephants and a rhino, a giraffe at the door and ribbons of blue, green and red running the length of the roof. It was a formal dinner, and nobody forgot what it was for.',
+    details: ['Large marquee with coloured ceiling drapes', 'Chandeliers and hanging greenery', 'Life-size animal cut-outs', 'Fresh flowers on every table'],
+    rows: [['tent8'], ['seats9', 'savannah-chairs'], ['seats5']],
+  },
+  {
+    slug: 'national-wildlife-census',
+    seo: ["National Wildlife Census 2024 launch marquee", "A national launch on open grassland in Kenya. Nova brought the whole venue: marquee, floor, seating for the audience and a red carpet."], kind: 'Corporate', title: 'National Wildlife Census ’24', meta: 'Phase two launch',
+    cover: 'tent9',
+    intro: 'A national launch on dry grassland with nothing around it. We brought the venue: marquee, floor, seating for a full audience, and a red carpet running out into the grass.',
+    details: ['Marquee on open ground', 'Fabric ceiling with animal-print swags', 'Lounge seating for officials', 'Theatre seating and red carpet'],
+    rows: [['tent9'], ['seats6']],
+  },
+  {
+    slug: 'an-aisle-between-tents',
+    seo: ["Outdoor wedding with a floral aisle, Kenya", "An outdoor wedding with shade on both sides: white tents, a grass aisle between long borders of flowers and a white backdrop with roses."], kind: 'Weddings', title: 'An aisle between tents', meta: 'V & J',
+    cover: 'stage11',
+    intro: 'Guests sat in shade on both sides and the couple walked up the middle, on grass, between two long borders of flowers.',
+    details: ['Flower-lined grass aisle', 'White backdrop with flower columns', 'Couple’s table with garland', 'Side tents for guests'],
+    rows: [['stage11'], ['stage6', 'stage12']],
+  },
+  {
+    slug: 'a-castle-and-a-wild-one',
+    seo: ["Children’s birthday party decor in Kenya", "Two children’s birthday set-ups by Nova: a pastel castle tall enough to walk through, and a first birthday with balloons and a photo wall."], kind: 'Celebrations', title: 'A castle and a wild one', meta: 'Children’s birthdays',
+    cover: 'stage9',
+    intro: 'Two birthdays, two very different guests of honour. One got a pastel castle tall enough to walk through. The other was turning one, so we made a wall of his first year.',
+    details: ['Walk-through castle set', 'Balloon installations', 'Child-height tables and chairs', 'Photo wall with month-by-month pictures'],
+    rows: [['stage8']],
+  },
+];
+export const kinds = ['Weddings', 'Corporate', 'Celebrations'];
+export const bySlug = (s) => work.find((w) => w.slug === s);

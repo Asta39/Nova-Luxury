@@ -1,0 +1,78 @@
+export const services = [
+  {
+    path: '/weddings', share: 'arbour-roses', icon: 'heart', event: 'wedding', nav: 'Weddings', title: 'Weddings, from the ruracio to the last dance',
+    metaTitle: 'Wedding planner in Nairobi, Kenya', metaDesc: 'Wedding planning, decor, tents and coordination across Kenya. Traditional ceremonies, garden weddings and destination weddings by Nova Luxury Events, Nairobi.',
+    line: 'Garden, lakeside, family compound or ballroom. Traditional, white, or both in one weekend.',
+    hero: 'ceremony-hedge', video: 'clearing',
+    lead: 'You get one team for the whole thing. We find the venue or build one, design it, book the people and run the day, so your family can sit down and be guests.',
+    parts: [
+      ['Traditional ceremonies', 'Ruracio, ngurario and other family ceremonies. We work with your elders on the order of things and build around it, not over it.', 'seats3'],
+      ['Garden and white weddings', 'Ceremony, cocktail hour and reception in one place, with a tent plan for the rain.', 'reception-wide'],
+      ['Destination weddings', 'The coast, the Mara, the lakes, Mount Kenya. We handle travel, rooms and local suppliers for your guests too.', 'tent12'],
+    ],
+    includes: ['Venue search', 'Design and decor', 'Tents, seating and flooring', 'Flowers', 'Caterer, photo and music booking', 'Guest logistics', 'Coordination on the day'],
+    faqs: [
+      ['How far ahead should we book?', 'Six to twelve months gives you the most choice of venues and suppliers. We do take shorter timelines when the date is free, so ask.'],
+      ['Can you do the traditional and the white wedding?', 'Yes. Many couples do both, and planning them together keeps the budget and the suppliers in one place.'],
+      ['Can we hire you only for decor and tents?', 'Yes. Tell us what you already have and we’ll quote for the rest.'],
+    ],
+    related: ['a-clearing-in-the-trees', 'down-by-the-lake', 'the-stone-wall-garden'],
+  },
+  {
+    path: '/corporate-events', share: 'IUCN2', icon: 'building', event: 'corporate', nav: 'Corporate', title: 'Conferences, launches and dinners that run on time',
+    metaTitle: 'Corporate event management in Nairobi, Kenya', metaDesc: 'Conferences, product launches, AGMs, gala dinners and retreats across Kenya. Staging, tents, AV and guest logistics by Nova Luxury Events, Nairobi.',
+    line: 'Forums, launches, AGMs, awards and gala dinners, in a hotel ballroom or on open grassland.',
+    hero: 'IUCN5', video: 'conservation',
+    lead: 'We’ve set up for IUCN, the Ministry of Tourism & Wildlife and the National Wildlife Census. Your team brings the programme. We look after the room, the people in it and everyone’s journey there.',
+    parts: [
+      ['Conferences and forums', 'Plenary stages, breakout rooms, screens, sound, registration and speaker handling.', 'IUCN2'],
+      ['Launches and public events', 'A complete venue where there isn’t one: marquee, stage, power, seating and branding.', 'tent9'],
+      ['Gala dinners and awards', 'Table design, lighting and a running order that gets people home at a sensible hour.', 'savannah-interior'],
+    ],
+    includes: ['Venue or marquee', 'Stage and set design', 'Sound, screens and lighting', '3D renders before the build', 'Airport pickup and hotels', 'Security', 'Safari or coast add-ons for visiting guests'],
+    faqs: [
+      ['Can you follow our brand guidelines?', 'Yes. Send them over and we’ll apply them to the stage, signage and print, and share proofs before anything is made.'],
+      ['Do you look after international guests?', 'Yes. We arrange airport pickup, hotels, transport and security, and can add a safari or coast trip afterwards.'],
+      ['Can we see the room before the day?', 'For larger set-ups we can build a 3D render of the space so your team can approve the layout and sightlines.'],
+    ],
+    related: ['africa-conservation-forum-2024', 'the-savannah-tent', 'national-wildlife-census'],
+  },
+  {
+    path: '/celebrations', share: 'seats8', icon: 'gift', event: 'celebration', nav: 'Celebrations', title: 'Birthdays, graduations and everything worth gathering for',
+    metaTitle: 'Birthday and party planner in Nairobi, Kenya', metaDesc: 'Birthday parties, baby showers, graduations, anniversaries and private dinners planned and styled by Nova Luxury Events in Nairobi and across Kenya.',
+    line: 'First birthdays, sixtieths, baby showers, graduations, retirements and dinners at home.',
+    hero: 'stage9',
+    lead: 'Smaller events deserve the same care. Tell us who it’s for and what they love. We’ll turn it into a theme, set it up and clear it away.',
+    parts: [
+      ['Children’s parties', 'Sets they can walk into, tables at their height and someone else to clean up.', 'stage8'],
+      ['Milestones', 'Big birthdays, anniversaries, graduations and retirements, with the person’s story built into the room.', 'seats8'],
+      ['Private dinners', 'A long table at home, under a canopy or in a garden. Quiet service and good light.', 'tent6'],
+    ],
+    includes: ['Theme and styling', 'Balloons, flowers and backdrops', 'Tables, chairs and linen', 'Tents and canopies', 'Entertainment booking', 'Surprise planning', 'Set-up and clear-down'],
+    faqs: [
+      ['How much notice do you need?', 'Four to six weeks is comfortable for a themed party with custom pieces. We can sometimes work faster.'],
+      ['Can you help with a surprise?', 'Yes. We’ll deal with you only, and time the set-up around when the guest of honour is out.'],
+      ['Do you work in private homes?', 'Yes. We visit first to measure up, then agree access and clear-down times with you.'],
+    ],
+    related: ['a-castle-and-a-wild-one', 'the-stone-wall-garden'],
+  },
+  {
+    path: '/tents-and-decor', share: 'tent-aerial', icon: 'lamp', event: 'tents', nav: 'Tents & decor', title: 'Tents, drapes, tables and lights',
+    metaTitle: 'Tent hire and event decor in Nairobi, Kenya', metaDesc: 'Marquee and tent hire, draping, seating, tables, flooring, flowers and lighting for events in Nairobi and across Kenya.',
+    line: 'Marquees, clear roofs, canopies, draping, seating and lighting, delivered and built.',
+    hero: 'reception-wide',
+    lead: 'Already have a planner, or planning it yourself? Hire the structure and styling from us. We deliver, build, dress and collect.',
+    parts: [
+      ['Marquees', 'White lined marquees and clear-roof frames for dinners, launches and receptions.', 'tent3'],
+      ['Canopies', 'Timber-frame canopies with cloth roofs, for shade without walls.', 'tent11'],
+      ['Tables and seating', 'Round and long tables, chiavari, cross-back and folding chairs, linen and place settings.', 'seats5'],
+    ],
+    includes: ['Site visit and measuring', 'Marquees and canopies', 'Ceiling and wall draping', 'Flooring and dance floors', 'Tables, chairs and linen', 'Flowers and centrepieces', 'Chandeliers and fairy lights'],
+    faqs: [
+      ['How do I know what size tent I need?', 'Tell us your guest count and whether you want a stage or dance floor. We’ll visit the site and recommend a size.'],
+      ['Do you deliver outside Nairobi?', 'Yes. We’ve built on open grassland and by the lake. Transport is quoted by distance.'],
+      ['Is set-up included?', 'Our crew delivers, builds and collects. Your quote will list everything that’s covered.'],
+    ],
+    related: ['the-savannah-tent', 'national-wildlife-census', 'down-by-the-lake'],
+  },
+];

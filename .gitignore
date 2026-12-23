@@ -1,8 +1,15 @@
-.DS_Store
 node_modules
+dist
+.env
+.env.*
+.DS_Store
 .idea
-package-lock.json
-/build
-.vscode/
-.idea/
-vite.config.*s.*
+.vscode
+# built from photos/ by `npm run images`
+public/img
+src/generated
+.ssr
+.claude
+instagram-export/
+
+.share/
