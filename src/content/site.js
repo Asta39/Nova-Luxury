@@ -16,8 +16,6 @@ export const site = {
   social: [
     ['Instagram', 'https://www.instagram.com/novaluxuryeventske/'],
     ['TikTok', 'https://www.tiktok.com/@novaluxuryevents'],
-    ['Facebook', 'https://facebook.com/novaluxuryevents'],
-    ['LinkedIn', 'https://linkedin.com/company/novaluxuryevents'],
   ],
   analytics: 'G-6BK6W50113',
 };
